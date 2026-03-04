@@ -1,0 +1,13 @@
+# Ignore the data folders
+invoices/
+source_documents/
+
+# Ignore the output files
+*.csv
+*.xlsx
+
+# Ignore Python cache and environment files
+__pycache__/
+*.pyc
+.venv/
+.env
